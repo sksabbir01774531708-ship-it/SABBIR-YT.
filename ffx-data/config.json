@@ -1,7 +1,11 @@
 {
   "logo": null,
   "ffBanner": null,
-  "banners": null,
+  "banners": [
+    "banner-1796488493702-7112.jpg",
+    "default:Banner 2.jpg",
+    "default:Banner 3.jpg"
+  ],
   "quick": [
     {
       "label": "Telegram",
